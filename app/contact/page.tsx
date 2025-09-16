@@ -1,7 +1,6 @@
 "use client"
 
 import type React from "react"
-
 import { useState } from "react"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
@@ -21,12 +20,13 @@ export default function ContactPage() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
-    // Handle form submission
     console.log("Form submitted:", formData)
     alert("Thank you for your message! We'll get back to you soon.")
   }
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
+  const handleChange = (
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
+  ) => {
     setFormData({
       ...formData,
       [e.target.name]: e.target.value,
@@ -38,15 +38,19 @@ export default function ContactPage() {
       {/* Header */}
       <div className="bg-[rgb(36,58,78)] text-white py-20">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <Link href="/" className="inline-flex items-center text-white/80 hover:text-white mb-8 transition-colors">
+          <Link
+            href="/"
+            className="inline-flex items-center text-white/80 hover:text-white mb-8 transition-colors"
+          >
             <ArrowLeft className="h-4 w-4 mr-2" />
             Back to Home
           </Link>
           <div className="max-w-3xl">
             <h1 className="text-4xl sm:text-5xl font-bold mb-6">Get In Touch</h1>
             <p className="text-xl text-white/90 leading-relaxed">
-              Ready to start your next project? Let's discuss how we can help transform your digital presence and
-              achieve your business goals.
+              Ready to start your next project? Let's discuss how our talented
+              team can help transform your digital presence and achieve your
+              business goals.
             </p>
           </div>
         </div>
@@ -59,13 +63,18 @@ export default function ContactPage() {
             <Card>
               <CardHeader>
                 <CardTitle>Send us a message</CardTitle>
-                <CardDescription>Fill out the form below and we'll get back to you within 24 hours.</CardDescription>
+                <CardDescription>
+                  Fill out the form below and we'll get back to you within 24 hours.
+                </CardDescription>
               </CardHeader>
               <CardContent>
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div>
-                      <label htmlFor="name" className="block text-sm font-medium text-foreground mb-2">
+                      <label
+                        htmlFor="name"
+                        className="block text-sm font-medium text-foreground mb-2"
+                      >
                         Full Name *
                       </label>
                       <Input
@@ -79,7 +88,10 @@ export default function ContactPage() {
                       />
                     </div>
                     <div>
-                      <label htmlFor="email" className="block text-sm font-medium text-foreground mb-2">
+                      <label
+                        htmlFor="email"
+                        className="block text-sm font-medium text-foreground mb-2"
+                      >
                         Email Address *
                       </label>
                       <Input
@@ -95,7 +107,10 @@ export default function ContactPage() {
                   </div>
 
                   <div>
-                    <label htmlFor="company" className="block text-sm font-medium text-foreground mb-2">
+                    <label
+                      htmlFor="company"
+                      className="block text-sm font-medium text-foreground mb-2"
+                    >
                       Company Name
                     </label>
                     <Input
@@ -109,7 +124,10 @@ export default function ContactPage() {
                   </div>
 
                   <div>
-                    <label htmlFor="service" className="block text-sm font-medium text-foreground mb-2">
+                    <label
+                      htmlFor="service"
+                      className="block text-sm font-medium text-foreground mb-2"
+                    >
                       Service Interested In
                     </label>
                     <select
@@ -130,7 +148,10 @@ export default function ContactPage() {
                   </div>
 
                   <div>
-                    <label htmlFor="message" className="block text-sm font-medium text-foreground mb-2">
+                    <label
+                      htmlFor="message"
+                      className="block text-sm font-medium text-foreground mb-2"
+                    >
                       Project Details *
                     </label>
                     <Textarea
@@ -144,7 +165,10 @@ export default function ContactPage() {
                     />
                   </div>
 
-                  <Button type="submit" className="w-full bg-[rgb(36,58,78)] hover:bg-[rgb(46,68,88)] text-white">
+                  <Button
+                    type="submit"
+                    className="w-full bg-[rgb(36,58,78)] hover:bg-[rgb(46,68,88)] text-white"
+                  >
                     Send Message
                   </Button>
                 </form>
@@ -156,7 +180,9 @@ export default function ContactPage() {
               <Card>
                 <CardHeader>
                   <CardTitle>Contact Information</CardTitle>
-                  <CardDescription>Get in touch with us through any of these channels</CardDescription>
+                  <CardDescription>
+                    Get in touch with us through any of these channels
+                  </CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-6">
                   <div className="flex items-start space-x-4">
@@ -165,8 +191,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <h3 className="font-medium text-foreground">Email</h3>
-                      <p className="text-muted-foreground">hello@triotrick.com</p>
-                      <p className="text-muted-foreground">support@triotrick.com</p>
+                      <p className="text-muted-foreground">triotrick0630@gmail.com</p>
                     </div>
                   </div>
 
@@ -176,8 +201,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <h3 className="font-medium text-foreground">Phone</h3>
-                      <p className="text-muted-foreground">+1 (555) 123-4567</p>
-                      <p className="text-muted-foreground">+1 (555) 987-6543</p>
+                      <p className="text-muted-foreground">+977 9762621531</p>
                     </div>
                   </div>
 
@@ -187,8 +211,8 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <h3 className="font-medium text-foreground">Office</h3>
-                      <p className="text-muted-foreground">123 Innovation Street</p>
-                      <p className="text-muted-foreground">Tech District, CA 94105</p>
+                      <p className="text-muted-foreground">Shrinkhala toll</p>
+                      <p className="text-muted-foreground">Kathmandu, Nepal 44600</p>
                     </div>
                   </div>
 
@@ -205,6 +229,7 @@ export default function ContactPage() {
                 </CardContent>
               </Card>
 
+              {/* Updated Why Choose Us */}
               <Card>
                 <CardHeader>
                   <CardTitle>Why Choose TrioTrick?</CardTitle>
@@ -213,19 +238,19 @@ export default function ContactPage() {
                   <ul className="space-y-3 text-muted-foreground">
                     <li className="flex items-center">
                       <div className="w-2 h-2 bg-primary rounded-full mr-3"></div>
-                      8+ years of industry experience
+                      A new company with fresh and innovative ideas
                     </li>
                     <li className="flex items-center">
                       <div className="w-2 h-2 bg-primary rounded-full mr-3"></div>
-                      300+ successful projects delivered
+                      A team of highly talented and extraordinary professionals
                     </li>
                     <li className="flex items-center">
                       <div className="w-2 h-2 bg-primary rounded-full mr-3"></div>
-                      24/7 support and maintenance
+                      Proven expertise across multiple domains
                     </li>
                     <li className="flex items-center">
                       <div className="w-2 h-2 bg-primary rounded-full mr-3"></div>
-                      Cutting-edge technology stack
+                      Committed to delivering quality and client satisfaction
                     </li>
                   </ul>
                 </CardContent>
